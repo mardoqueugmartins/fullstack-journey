@@ -94,19 +94,19 @@ Acessibilidade garante que todos usem o site (contraste, teclado, leitor de tela
 
 **Requisitos**
 
-- [ ] HTML semântico, sem framework de CSS
-- [ ] Responsiva de 360px a 1440px
-- [ ] Formulário acessível com validação nativa
-- [ ] Botão de WhatsApp visível no celular
-- [ ] Seção de prova social e chamada para ação clara
+- [x] HTML semântico, sem framework de CSS
+- [x] Responsiva de 360px a 1440px
+- [x] Formulário acessível com validação nativa
+- [x] Botão de WhatsApp visível no celular
+- [x] Seção de prova social e chamada para ação clara
 
 **Critérios de pronto**
 
-- [ ] Lighthouse 90+ em Performance, Acessibilidade e SEO
-- [ ] Publicada no GitHub Pages ou Vercel
-- [ ] README com prints e decisões de design
+- [x] Lighthouse 90+ em Performance, Acessibilidade e SEO
+- [x] Publicada no GitHub Pages ou Vercel
+- [x] README com prints e decisões de design
 
-**Entrega:** _link do repositório ou deploy_
+**Entrega:** [Repositório](https://github.com/mardoqueugmartins/landing-restaurante) · [Site no ar](https://mardoqueugmartins.github.io/landing-restaurante/)
 
 ---
 
@@ -138,9 +138,8 @@ Acessibilidade garante que todos usem o site (contraste, teclado, leitor de tela
 - **O que travou:** o deploy do site real no cPanel depois do merge, e o zsh "comendo" o :r de $NOVO:refs no push.
 - **Commits / links:** [PR #9](https://github.com/mardoqueugmartins/fullstack-journey/pull/9)
 
-
 ### Dia 10
 
-- **O que aprendi:**
-- **O que travou:**
-- **Commits / links:**
+- **O que aprendi:** planejar antes de codar (briefing com um objetivo só: reservar mesa), `<a>` leva a outro lugar e `<button>` faz uma ação, variáveis CSS, `aspect-ratio`, `position: fixed` para o botão do WhatsApp e publicar no GitHub Pages.
+- **O que travou:** lembrar a estrutura da tabela (o `caption` vai dentro do `table`), esquecer `label` e `name` nos campos do formulário, e a seção do hero que se perdeu ao editar o HTML.
+- **Commits / links:** [Repositório](https://github.com/mardoqueugmartins/landing-restaurante) (PRs #1, #2 e #3) · [Site no ar](https://mardoqueugmartins.github.io/landing-restaurante/)

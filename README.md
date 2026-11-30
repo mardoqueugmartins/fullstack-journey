@@ -58,8 +58,8 @@ Legenda: ✅ concluída · 🟡 em andamento · ⬜ a fazer
 
 | Mês |                                      Semana                                      | Tema                                             | Projeto                             | Status |
 | :-: | :------------------------------------------------------------------------------: | ------------------------------------------------ | ----------------------------------- | :----: |
-|  1  |          [01](./mes-01-fundamentos/semana-01-terminal-git-ia/README.md)          | Terminal, Git e IA do jeito certo                | Dev Journal                         |  ✅    |
-|  1  |      [02](./mes-01-fundamentos/semana-02-html-css-acessibilidade/README.md)      | HTML semântico, CSS moderno e acessibilidade     | Landing page de conversão           |   ⬜   |
+|  1  |          [01](./mes-01-fundamentos/semana-01-terminal-git-ia/README.md)          | Terminal, Git e IA do jeito certo                | Dev Journal                         |   ✅   |
+|  1  |      [02](./mes-01-fundamentos/semana-02-html-css-acessibilidade/README.md)      | HTML semântico, CSS moderno e acessibilidade     | Landing page de conversão           |   ✅   |
 |  1  |         [03](./mes-01-fundamentos/semana-03-javascript-logica/README.md)         | JavaScript 1: variáveis, condições e laços       | Simulador de parcelamento           |   🟡   |
 |  1  | [04](./mes-01-fundamentos/semana-04-javascript-funcoes-arrays-objetos/README.md) | JavaScript 2: funções, arrays e objetos          | Analisador de extrato               |   ⬜   |
 |  1  |            [05](./mes-01-fundamentos/semana-05-dom-eventos/README.md)            | DOM, eventos e dados no navegador                | Gerenciador de prazos 🏆            |   ⬜   |
