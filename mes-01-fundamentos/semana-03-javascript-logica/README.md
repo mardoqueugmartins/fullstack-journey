@@ -118,7 +118,7 @@ Programar é quebrar um problema grande em passos pequenos. Depurar é descobrir
 
 - **O que aprendi:** `const` por padrão e `let` só quando o valor muda; template string com crases e `${}`; `"42" + 8` dá `"428"` porque o `+` junta quando um lado é texto (por isso `Number()`); `typeof null` dá `object` (bug antigo do JS); trocar duas variáveis com uma variável temporária; `.toFixed(2)` para valores em dinheiro; `undefined` = ainda não tem valor, `null` = vazio de propósito.
 - **O que travou:** trocar as variáveis sem escrever os números na mão (precisei do "terceiro copo") e a conta do desconto (multipliquei o 0.15 por 100 em vez de multiplicar pelo preço).
-- **Commits / links:** [exercícios do dia 11](./exercicios/dia-11/)
+- **Commits / links:** [exercícios do dia 11](./exercicios/dia-11/) · [PR #11](https://github.com/mardoqueugmartins/fullstack-journey/pull/11)
 
 ### Dia 12
 
