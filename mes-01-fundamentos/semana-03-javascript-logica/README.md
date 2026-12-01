@@ -20,12 +20,12 @@ Variáveis guardam valores. let pode mudar, const não pode ser reatribuída. Os
 
 **Exercícios**
 
-- [ ] Declare nome, idade e ehEstudante e imprima com template string.
-- [ ] Converta '42' em número e some 8.
-- [ ] Use typeof em 6 valores diferentes e anote os resultados.
-- [ ] Troque o valor de duas variáveis entre si.
-- [ ] Calcule o preço final de um produto com 15% de desconto.
-- [ ] Explique num comentário a diferença entre null e undefined.
+- [x] Declare nome, idade e ehEstudante e imprima com template string.
+- [x] Converta '42' em número e some 8.
+- [x] Use typeof em 6 valores diferentes e anote os resultados.
+- [x] Troque o valor de duas variáveis entre si.
+- [x] Calcule o preço final de um produto com 15% de desconto.
+- [x] Explique num comentário a diferença entre null e undefined.
 
 **Desafio:** Crie um cartão de visita no console usando só uma template string de várias linhas.
 
@@ -116,9 +116,9 @@ Programar é quebrar um problema grande em passos pequenos. Depurar é descobrir
 
 ### Dia 11
 
-- **O que aprendi:**
-- **O que travou:**
-- **Commits / links:**
+- **O que aprendi:** `const` por padrão e `let` só quando o valor muda; template string com crases e `${}`; `"42" + 8` dá `"428"` porque o `+` junta quando um lado é texto (por isso `Number()`); `typeof null` dá `object` (bug antigo do JS); trocar duas variáveis com uma variável temporária; `.toFixed(2)` para valores em dinheiro; `undefined` = ainda não tem valor, `null` = vazio de propósito.
+- **O que travou:** trocar as variáveis sem escrever os números na mão (precisei do "terceiro copo") e a conta do desconto (multipliquei o 0.15 por 100 em vez de multiplicar pelo preço).
+- **Commits / links:** [exercícios do dia 11](./exercicios/dia-11/) · [PR #11](https://github.com/mardoqueugmartins/fullstack-journey/pull/11)
 
 ### Dia 12
 
