@@ -39,12 +39,12 @@ Operadores calculam e comparam. if/else e switch escolhem caminhos diferentes co
 
 **Exercícios**
 
-- [ ] Diga se um número é par ou ímpar.
-- [ ] Encontre o maior entre 3 números.
-- [ ] Classifique uma nota em A, B, C ou D.
-- [ ] Diga se um ano é bissexto.
-- [ ] Aplique desconto progressivo conforme o valor da compra.
-- [ ] Use switch para dizer se um dia é útil ou fim de semana.
+- [x] Diga se um número é par ou ímpar.
+- [x] Encontre o maior entre 3 números.
+- [x] Classifique uma nota em A, B, C ou D.
+- [x] Diga se um ano é bissexto.
+- [x] Aplique desconto progressivo conforme o valor da compra.
+- [x] Use switch para dizer se um dia é útil ou fim de semana.
 
 **Desafio:** Explique == vs === com 3 exemplos que dão resultados diferentes.
 
@@ -122,9 +122,9 @@ Programar é quebrar um problema grande em passos pequenos. Depurar é descobrir
 
 ### Dia 12
 
-- **O que aprendi:**
-- **O que travou:**
-- **Commits / links:** [calcular desconto](./exercicios/condicionais-calcular-desconto.js) · [validar saída](./exercicios/condicionais-validar-saida.js)
+- **O que aprendi:** `%` dá o resto da divisão (par/ímpar, bissexto); `===` compara valor e tipo, `=` só guarda; `&&`, `||` e parênteses para juntar condições; cadeia de `if/else if/else` começando pela faixa mais alta; `switch` com cases empilhados, `break` e `default` (sem `break` acontece o fall-through); `.toLowerCase()` antes de comparar texto; `==` converte tipos e `===` não, por isso uso sempre `===`.
+- **O que travou:** empate no "maior de 3" (precisei de `>=`); `NaN` no desconto progressivo por calcular antes do `if` definir o percentual (o código roda de cima para baixo); e o `switch` sem `console.log`, que não imprimia nada.
+- **Commits / links:** [exercícios do dia 12](./exercicios/dia-12/) · [calcular desconto](./exercicios/condicionais-calcular-desconto.js) · [validar saída](./exercicios/condicionais-validar-saida.js) · [PR #12](https://github.com/mardoqueugmartins/fullstack-journey/pull/12)
 
 ### Dia 13
 
