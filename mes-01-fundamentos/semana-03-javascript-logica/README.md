@@ -124,7 +124,7 @@ Programar é quebrar um problema grande em passos pequenos. Depurar é descobrir
 
 - **O que aprendi:** `%` dá o resto da divisão (par/ímpar, bissexto); `===` compara valor e tipo, `=` só guarda; `&&`, `||` e parênteses para juntar condições; cadeia de `if/else if/else` começando pela faixa mais alta; `switch` com cases empilhados, `break` e `default` (sem `break` acontece o fall-through); `.toLowerCase()` antes de comparar texto; `==` converte tipos e `===` não, por isso uso sempre `===`.
 - **O que travou:** empate no "maior de 3" (precisei de `>=`); `NaN` no desconto progressivo por calcular antes do `if` definir o percentual (o código roda de cima para baixo); e o `switch` sem `console.log`, que não imprimia nada.
-- **Commits / links:** [exercícios do dia 12](./exercicios/dia-12/) · [calcular desconto](./exercicios/condicionais-calcular-desconto.js) · [validar saída](./exercicios/condicionais-validar-saida.js)
+- **Commits / links:** [exercícios do dia 12](./exercicios/dia-12/) · [calcular desconto](./exercicios/condicionais-calcular-desconto.js) · [validar saída](./exercicios/condicionais-validar-saida.js) · [PR #12](https://github.com/mardoqueugmartins/fullstack-journey/pull/12)
 
 ### Dia 13
 
