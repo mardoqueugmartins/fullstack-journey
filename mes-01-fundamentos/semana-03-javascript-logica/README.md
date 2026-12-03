@@ -130,7 +130,7 @@ Programar é quebrar um problema grande em passos pequenos. Depurar é descobrir
 
 - **O que aprendi:** `for` com início, condição e passo; acumulador (`let soma = 0` + `soma += i`) para somar dentro do laço; andar de 2 em 2 com `i += 2`; `for...of` para percorrer um texto letra por letra; `.includes()` para checar se a letra é vogal; bandeira (`ehPrimo = true`) + `break` para parar quando acha a resposta; `.repeat()` para montar a pirâmide; FizzBuzz com a ordem certa das condições.
 - **O que travou:** imprimir em vez de somar (o cofrinho ficou vazio); comparar a frase inteira em vez da letra no contador de vogais; `i % numero` invertido no primo; e na pirâmide, usar `altura` no lugar de `espacos`.
-- **Commits / links:** [exercícios do dia 13](./exercicios/dia-13/)
+- **Commits / links:** [exercícios do dia 13](./exercicios/dia-13/) · [PR #13](https://github.com/mardoqueugmartins/fullstack-journey/pull/13)
 
 ### Dia 14
 
