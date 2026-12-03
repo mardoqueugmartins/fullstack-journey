@@ -58,12 +58,12 @@ for, while e for...of repetem ações até uma condição parar. break interromp
 
 **Exercícios**
 
-- [ ] Imprima de 1 a 100.
-- [ ] Mostre a tabuada de um número.
-- [ ] Some todos os pares até 1000.
-- [ ] Resolva o FizzBuzz.
-- [ ] Conte as vogais de uma frase.
-- [ ] Diga se um número é primo.
+- [x] Imprima de 1 a 100.
+- [x] Mostre a tabuada de um número.
+- [x] Some todos os pares até 1000.
+- [x] Resolva o FizzBuzz.
+- [x] Conte as vogais de uma frase.
+- [x] Diga se um número é primo.
 
 **Desafio:** Desenhe uma pirâmide de asteriscos com altura n no console.
 
@@ -128,9 +128,9 @@ Programar é quebrar um problema grande em passos pequenos. Depurar é descobrir
 
 ### Dia 13
 
-- **O que aprendi:**
-- **O que travou:**
-- **Commits / links:**
+- **O que aprendi:** `for` com início, condição e passo; acumulador (`let soma = 0` + `soma += i`) para somar dentro do laço; andar de 2 em 2 com `i += 2`; `for...of` para percorrer um texto letra por letra; `.includes()` para checar se a letra é vogal; bandeira (`ehPrimo = true`) + `break` para parar quando acha a resposta; `.repeat()` para montar a pirâmide; FizzBuzz com a ordem certa das condições.
+- **O que travou:** imprimir em vez de somar (o cofrinho ficou vazio); comparar a frase inteira em vez da letra no contador de vogais; `i % numero` invertido no primo; e na pirâmide, usar `altura` no lugar de `espacos`.
+- **Commits / links:** [exercícios do dia 13](./exercicios/dia-13/) · [PR #13](https://github.com/mardoqueugmartins/fullstack-journey/pull/13)
 
 ### Dia 14
 
