@@ -136,7 +136,7 @@ Programar é quebrar um problema grande em passos pequenos. Depurar é descobrir
 
 - **O que aprendi:** escrever pseudocódigo em português antes do código; depurar como detetive, com `console.log` temporário e breakpoint no DevTools (Sources, Scope, Resume) para ver as variáveis a cada volta; `.length` e `palavra[i]` (a posição começa em 0, então a última é `length - 1`); `for` de trás para frente com `i--`; reaproveitar o inverter dentro do palíndromo; `.toLowerCase()` antes de comparar; no Beecrowd, ler a entrada com `readFileSync("/dev/stdin")` + `split("\n")`, converter com `Number()` e testar no terminal com `printf ... | node`.
 - **O que travou:** no inverter, comecei com `" "` (com espaço), somei a posição `i` em vez da letra `palavra[i]` e deixei o início fixo em 3; no palíndromo, deixei em minúsculas só a palavra invertida; no contador, a variável do laço não podia se chamar `letra`; e entender como o Beecrowd "dita" os números para o programa.
-- **Commits / links:** [exercícios do dia 14](./exercicios/dia-14/) · Beecrowd (Accepted): [1001](./exercicios/desafio-1001.js) · [1002](./exercicios/desafio-1002.js) · [1003](./exercicios/desafio-1003.js)
+- **Commits / links:** [exercícios do dia 14](./exercicios/dia-14/) · Beecrowd (Accepted): [1001](./exercicios/desafio-1001.js) · [1002](./exercicios/desafio-1002.js) · [1003](./exercicios/desafio-1003.js) · [PR #14](https://github.com/mardoqueugmartins/fullstack-journey/pull/14)
 
 ### Dia 15
 
